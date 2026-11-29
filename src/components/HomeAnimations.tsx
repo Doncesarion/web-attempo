@@ -1,10 +1,10 @@
 "use client"
 
-import { m, useInView } from "framer-motion"
+import { m, useInView, useReducedMotion } from "framer-motion"
 import { useRef, useState, useEffect } from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { ShieldCheck, CreditCard, Zap, Smartphone, CalendarDays, CheckCircle2, Check, Users, BarChart2, Settings, Banknote, Lock, Bell, Bot, Globe, Package, FileText, type LucideIcon } from "lucide-react"
+import { ShieldCheck, CreditCard, Zap, Smartphone, CalendarDays, CheckCircle2, Check, Users, BarChart2, Settings, Banknote, Lock, Bell, Bot, Globe, Package, FileText, RefreshCw, type LucideIcon } from "lucide-react"
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -53,6 +53,7 @@ function AnimatedStat({ value, label }: { value: string; label: string }) {
 
 export function HeroSection() {
   const [demoOpen, setDemoOpen] = useState(false)
+  const prefersReducedMotion = useReducedMotion()
   return (
     <>
     {demoOpen && <DemoModal onClose={() => setDemoOpen(false)} />}
@@ -69,13 +70,13 @@ export function HeroSection() {
       />
       {/* Blobs — CSS only (compositable) */}
       <m.div
-        animate={{ scale: [1, 1.12, 1], opacity: [0.1, 0.17, 0.1] }}
-        transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
+        animate={prefersReducedMotion ? undefined : { scale: [1, 1.12, 1], opacity: [0.1, 0.17, 0.1] }}
+        transition={prefersReducedMotion ? undefined : { duration: 9, repeat: Infinity, ease: "easeInOut" }}
         className="absolute top-0 left-0 w-[600px] h-[600px] bg-[#6C5CE4] rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none"
       />
       <m.div
-        animate={{ scale: [1, 0.88, 1], opacity: [0.08, 0.15, 0.08] }}
-        transition={{ duration: 11, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+        animate={prefersReducedMotion ? undefined : { scale: [1, 0.88, 1], opacity: [0.08, 0.15, 0.08] }}
+        transition={prefersReducedMotion ? undefined : { duration: 11, repeat: Infinity, ease: "easeInOut", delay: 2 }}
         className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#4F46E5] rounded-full blur-3xl translate-x-1/3 translate-y-1/3 pointer-events-none"
       />
 
@@ -84,8 +85,7 @@ export function HeroSection() {
         <div className="text-center lg:text-left order-1 lg:order-1">
           <div style={{ animation: "fade-in-up 0.6s ease both 0ms" }}>
             <span className="inline-flex items-center gap-2 bg-[#6C5CE4]/10 text-[#6C5CE4] px-4 py-1.5 rounded-full text-sm font-medium mb-5">
-              <span className="w-2 h-2 bg-[#6C5CE4] rounded-full animate-pulse" />
-              Cobro anticipado · IA 24/7 · Sin comisión por cita
+              Cobra antes — IA 24/7 — sin comisión
             </span>
           </div>
 
@@ -131,7 +131,7 @@ export function HeroSection() {
           >
             <a
               href="https://app.attempo.cl/registro"
-              className="px-8 py-4 bg-[#6C5CE4] hover:bg-[#4F46E5] text-white font-semibold rounded-xl transition-all text-lg shadow-lg shadow-[#6C5CE4]/25 hover:shadow-[#6C5CE4]/40 hover:-translate-y-0.5 active:translate-y-0"
+              className="px-8 py-4 bg-[#6C5CE4] hover:bg-[#4F46E5] text-white font-semibold rounded-xl transition-[background-color,box-shadow,transform] text-lg shadow-lg shadow-[#6C5CE4]/25 hover:shadow-[#6C5CE4]/40 hover:-translate-y-0.5 active:translate-y-0"
             >
               Empieza gratis
             </a>
@@ -176,13 +176,13 @@ export function HeroSection() {
               <div className="rounded-[2.4rem] overflow-hidden bg-[#f8f7ff] flex flex-col" style={{ height: 540 }}>
                 {/* App header */}
                 <div className="bg-[#6C5CE4] px-4 pt-9 pb-4 flex-shrink-0">
-                  <p className="text-white/60 text-[9px] uppercase tracking-widest mb-0.5">attempo</p>
+                  <p className="text-white/60 text-[9px] mb-0.5">attempo</p>
                   <p className="text-white font-bold text-sm leading-tight">Barbería The Cut</p>
                   <p className="text-white/60 text-[10px] mt-0.5">Reservas online · Ñuñoa</p>
                 </div>
                 {/* Day selector */}
                 <div className="px-3 pt-3 pb-2 bg-white border-b border-gray-100 flex-shrink-0">
-                  <p className="text-[8px] text-gray-400 uppercase tracking-wider mb-2">Octubre 2026</p>
+                  <p className="text-[8px] text-gray-400 mb-2">Octubre 2026</p>
                   <div className="flex gap-1 justify-between">
                     {[
                       { d: "L", n: "28" },
@@ -200,7 +200,7 @@ export function HeroSection() {
                 </div>
                 {/* Time slots */}
                 <div className="flex-1 px-3 py-3 overflow-hidden">
-                  <p className="text-[8px] text-gray-400 uppercase tracking-wider mb-2">Horarios disponibles</p>
+                  <p className="text-[8px] text-gray-400 mb-2">Horarios disponibles</p>
                   <div className="flex flex-col gap-2">
                     {[
                       { hora: "09:00", libre: false },
@@ -211,7 +211,7 @@ export function HeroSection() {
                     ].map(({ hora, libre }) => (
                       <div
                         key={hora}
-                        className={`flex items-center justify-between px-3 py-2 rounded-xl border transition-all ${
+                        className={`flex items-center justify-between px-3 py-2 rounded-xl border transition-colors ${
                           libre
                             ? "border-[#6C5CE4]/25 bg-white shadow-sm"
                             : "border-gray-100 bg-gray-50 opacity-40"
@@ -240,8 +240,8 @@ export function HeroSection() {
             </div>
             {/* Floating cards — desktop only */}
             <m.div
-              animate={{ y: [0, -6, 0] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+              animate={prefersReducedMotion ? { y: 0 } : { y: [0, -6, 0] }}
+              transition={prefersReducedMotion ? undefined : { duration: 3, repeat: Infinity, ease: "easeInOut" }}
               className="absolute -left-16 top-1/4 bg-white rounded-2xl shadow-lg p-3 hidden lg:flex items-center gap-3 w-44"
             >
               <div className="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center flex-shrink-0"><CalendarDays className="w-5 h-5 text-green-600" /></div>
@@ -251,8 +251,8 @@ export function HeroSection() {
               </div>
             </m.div>
             <m.div
-              animate={{ y: [0, 6, 0] }}
-              transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+              animate={prefersReducedMotion ? { y: 0 } : { y: [0, 6, 0] }}
+              transition={prefersReducedMotion ? undefined : { duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
               className="absolute -right-12 bottom-1/4 bg-white rounded-2xl shadow-lg p-3 hidden lg:flex items-center gap-3 w-44"
             >
               <div className="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center flex-shrink-0"><CheckCircle2 className="w-5 h-5 text-[#6C5CE4]" /></div>
@@ -353,13 +353,13 @@ function DemoModal({ onClose }: { onClose: () => void }) {
             </div>
             <div className="flex flex-col gap-2">
               {[
-                { label: "Tarjeta de crédito", icon: "💳" },
-                { label: "Débito / Redcompra", icon: "🏦" },
-                { label: "Transferencia bancaria", icon: "🔄" },
-              ].map((m, i) => (
-                <div key={m.label} className={`flex items-center gap-3 px-4 py-3 rounded-xl border cursor-pointer transition-all ${i === 0 ? "border-[#009ee3] bg-blue-50" : "border-gray-100 hover:border-gray-200"}`}>
-                  <span>{m.icon}</span>
-                  <span className="text-sm text-gray-700 font-medium">{m.label}</span>
+                { label: "Tarjeta de crédito", Icon: CreditCard },
+                { label: "Débito / Redcompra", Icon: Banknote },
+                { label: "Transferencia bancaria", Icon: RefreshCw },
+              ].map((method, i) => (
+                <div key={method.label} className={`flex items-center gap-3 px-4 py-3 rounded-xl border cursor-pointer transition-[border-color,background-color] ${i === 0 ? "border-[#009ee3] bg-blue-50" : "border-gray-100 hover:border-gray-200"}`}>
+                  <method.Icon className="w-4 h-4 text-gray-500" />
+                  <span className="text-sm text-gray-700 font-medium">{method.label}</span>
                   {i === 0 && <span className="ml-auto text-[#009ee3] text-xs font-bold">✓</span>}
                 </div>
               ))}
@@ -461,7 +461,7 @@ function DemoModal({ onClose }: { onClose: () => void }) {
             <button
               key={t.key}
               onClick={() => { setTab(t.key as "paciente" | "profesional"); setPaso(0) }}
-              className={`flex-1 py-2.5 rounded-xl text-sm font-semibold transition-all cursor-pointer ${tab === t.key ? "bg-[#6C5CE4] text-white shadow-md shadow-[#6C5CE4]/20" : "bg-gray-100 text-gray-500 hover:bg-gray-200"}`}
+              className={`flex-1 py-2.5 rounded-xl text-sm font-semibold transition-[background-color,color,box-shadow] cursor-pointer ${tab === t.key ? "bg-[#6C5CE4] text-white shadow-md shadow-[#6C5CE4]/20" : "bg-gray-100 text-gray-500 hover:bg-gray-200"}`}
             >
               {t.label}
             </button>
@@ -471,14 +471,14 @@ function DemoModal({ onClose }: { onClose: () => void }) {
         {/* Stepper dots */}
         <div className="flex items-center justify-center gap-2 px-7 pt-5">
           {pasos.map((_, i) => (
-            <button key={i} onClick={() => setPaso(i)} className={`transition-all rounded-full cursor-pointer ${i === paso ? "w-6 h-2 bg-[#6C5CE4]" : "w-2 h-2 bg-gray-200 hover:bg-gray-300"}`} />
+            <button key={i} onClick={() => setPaso(i)} className={`transition-[background-color,width] rounded-full cursor-pointer ${i === paso ? "w-6 h-2 bg-[#6C5CE4]" : "w-2 h-2 bg-gray-200 hover:bg-gray-300"}`} />
           ))}
         </div>
 
         {/* Contenido */}
         <div className="px-7 py-6">
           <div className="mb-5">
-            <p className="text-xs font-semibold text-[#6C5CE4] uppercase tracking-wider mb-1">Paso {paso + 1} de {total}</p>
+            <p className="text-xs font-semibold text-[#6C5CE4] mb-1">Paso {paso + 1} de {total}</p>
             <h3 className="text-lg font-bold text-gray-900 leading-tight">{pasos[paso].titulo}</h3>
             <p className="text-sm text-gray-500 mt-1 leading-relaxed">{pasos[paso].desc}</p>
           </div>
@@ -496,13 +496,13 @@ function DemoModal({ onClose }: { onClose: () => void }) {
             <button
               onClick={() => setPaso(p => Math.max(0, p - 1))}
               disabled={paso === 0}
-              className="flex-1 py-3 rounded-xl border border-gray-200 text-sm font-semibold text-gray-600 hover:bg-gray-50 disabled:opacity-30 disabled:cursor-not-allowed transition-all cursor-pointer"
+              className="flex-1 py-3 rounded-xl border border-gray-200 text-sm font-semibold text-gray-600 hover:bg-gray-50 disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
             >
               ← Anterior
             </button>
             {paso < total - 1
-              ? <button onClick={() => setPaso(p => p + 1)} className="flex-1 py-3 rounded-xl bg-[#6C5CE4] text-white text-sm font-semibold hover:bg-[#5A4BD1] transition-all cursor-pointer">Siguiente →</button>
-              : <a href="https://app.attempo.cl/registro" className="flex-1 py-3 rounded-xl bg-[#6C5CE4] text-white text-sm font-bold text-center hover:bg-[#5A4BD1] transition-all">Empieza gratis →</a>
+              ? <button onClick={() => setPaso(p => p + 1)} className="flex-1 py-3 rounded-xl bg-[#6C5CE4] text-white text-sm font-semibold hover:bg-[#5A4BD1] transition-[background-color,color] cursor-pointer">Siguiente →</button>
+              : <a href="https://app.attempo.cl/registro" className="flex-1 py-3 rounded-xl bg-[#6C5CE4] text-white text-sm font-bold text-center hover:bg-[#5A4BD1] transition-[background-color,color]">Empieza gratis →</a>
             }
           </div>
         </div>
@@ -566,7 +566,7 @@ export function FeaturesSection() {
       >
         <m.div variants={fadeUp} className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16 pb-8 border-b border-gray-100">
           <div>
-            <span className="text-[#6C5CE4] text-sm font-medium uppercase tracking-wider">Funcionalidades</span>
+            <span className="text-[#6C5CE4] text-sm font-medium">Funcionalidades</span>
             <h2 className="text-4xl font-bold text-gray-900 mt-2">Todo lo que necesitas<br className="hidden sm:block" /> en un solo lugar</h2>
           </div>
           <p className="text-gray-500 text-sm leading-relaxed max-w-xs lg:text-right">
@@ -577,7 +577,7 @@ export function FeaturesSection() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {features.map((f) => (
             <m.div key={f.title} variants={fadeUp}>
-              <Link href={f.href} className="group flex flex-col gap-4 p-6 rounded-2xl border border-gray-100 bg-gray-50 hover:border-[#6C5CE4]/30 hover:bg-white hover:shadow-md transition-all duration-200 h-full">
+              <Link href={f.href} className="group flex flex-col gap-4 p-6 rounded-2xl border border-gray-100 bg-gray-50 hover:border-[#6C5CE4]/30 hover:bg-white hover:shadow-md transition-[border-color,background-color,box-shadow] duration-200 h-full">
                 <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 ${f.bg}`}>
                   <f.Icon className={`w-5 h-5 ${f.color}`} />
                 </div>
@@ -621,7 +621,7 @@ export function ScreenshotsSection() {
         className="max-w-7xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-16">
-          <span className="inline-block bg-[#6C5CE4]/20 text-[#8B7FF0] text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-6">
+          <span className="inline-block bg-[#6C5CE4]/20 text-[#8B7FF0] text-xs font-bold px-4 py-2 rounded-full mb-6">
             La plataforma
           </span>
           <h2 className="text-5xl sm:text-6xl font-bold text-white mb-4 leading-tight">
@@ -638,7 +638,7 @@ export function ScreenshotsSection() {
               <button
                 key={t.label}
                 onClick={() => setActive(i)}
-                className={`flex-shrink-0 lg:flex-shrink lg:w-full text-left px-4 py-3 lg:px-5 lg:py-4 rounded-2xl transition-all flex items-center gap-3 lg:gap-4 ${
+                className={`flex-shrink-0 lg:flex-shrink lg:w-full text-left px-4 py-3 lg:px-5 lg:py-4 rounded-2xl transition-[background-color,color,box-shadow] flex items-center gap-3 lg:gap-4 ${
                   active === i
                     ? "bg-[#6C5CE4] text-white shadow-lg shadow-[#6C5CE4]/30"
                     : "bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white"
@@ -755,6 +755,7 @@ export function ScreenshotsSection() {
 }
 
 export function WebpaySection() {
+  const prefersReducedMotion = useReducedMotion()
   const beneficios = [
     { Icon: ShieldCheck, title: "Pago 100% seguro", desc: "Tecnología SSL y estándares de seguridad bancaria de Transbank." },
     { Icon: CreditCard, title: "Débito y crédito", desc: "Acepta todas las tarjetas: Visa, Mastercard, American Express y más." },
@@ -773,7 +774,7 @@ export function WebpaySection() {
       >
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <m.div variants={fadeUp}>
-            <span className="text-[#6C5CE4] text-sm font-medium uppercase tracking-wider">Pagos en línea</span>
+            <span className="text-[#6C5CE4] text-sm font-medium">Pagos en línea</span>
             <h2 className="text-4xl font-bold text-gray-900 mt-2 mb-4">
               Cobra antes de confirmar,<br />sin perseguir a nadie
             </h2>
@@ -793,7 +794,7 @@ export function WebpaySection() {
                 </div>
               ))}
             </div>
-            <a href="/precios" className="inline-flex items-center gap-2 px-6 py-3 bg-[#6C5CE4] text-white font-semibold rounded-xl hover:bg-[#4F46E5] transition-all hover:-translate-y-0.5 shadow-lg shadow-[#6C5CE4]/25">
+            <a href="/precios" className="inline-flex items-center gap-2 px-6 py-3 bg-[#6C5CE4] text-white font-semibold rounded-xl hover:bg-[#4F46E5] transition-[background-color,box-shadow,transform] hover:-translate-y-0.5 shadow-lg shadow-[#6C5CE4]/25">
               Ver métodos de cobro →
             </a>
           </m.div>
@@ -823,8 +824,8 @@ export function WebpaySection() {
                 </div>
               </div>
               <m.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                animate={prefersReducedMotion ? { y: 0 } : { y: [0, -8, 0] }}
+                transition={prefersReducedMotion ? undefined : { duration: 3, repeat: Infinity, ease: "easeInOut" }}
                 className="absolute -top-4 -right-4 bg-green-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg"
               >
                 ✓ Pago confirmado
@@ -902,7 +903,7 @@ export function IntegracionesSection() {
         className="max-w-4xl mx-auto text-center"
       >
         <m.div variants={fadeUp}>
-          <span className="text-[#6C5CE4] text-sm font-medium uppercase tracking-wider">Integraciones</span>
+          <span className="text-[#6C5CE4] text-sm font-medium">Integraciones</span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-3">
             Una plataforma.<br className="sm:hidden" /> Todos tus canales.
           </h2>
@@ -915,7 +916,7 @@ export function IntegracionesSection() {
           {integraciones.map((canal) => (
             <div
               key={canal.nombre}
-              className="flex items-center gap-3 bg-white border border-gray-100 rounded-2xl px-5 py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all"
+              className="flex items-center gap-3 bg-white border border-gray-100 rounded-2xl px-5 py-3.5 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[box-shadow,transform]"
             >
               <div className={`w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0 ${canal.bg}`}>
                 <canal.Icon />
@@ -960,7 +961,7 @@ export function TestimonialsSection() {
         className="max-w-7xl mx-auto"
       >
         <m.div variants={fadeUp} className="mb-16">
-          <span className="text-[#8B7FF0] text-sm font-medium uppercase tracking-wider">Testimonios</span>
+          <span className="text-[#8B7FF0] text-sm font-medium">Testimonios</span>
           <h2 className="text-4xl font-bold text-white mt-2">Lo que dicen quienes ya usan attempo</h2>
         </m.div>
 
@@ -1094,14 +1095,14 @@ export function EspecialidadesSection() {
         className="max-w-7xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-14">
-          <span className="text-[#6C5CE4] text-sm font-medium tracking-wider">Para quién</span>
+          <span className="text-[#6C5CE4] text-sm font-medium">Para quién</span>
           <h2 className="text-4xl font-bold text-gray-900 mt-2 mb-4">Si tu negocio trabaja con citas,<br className="hidden sm:block" /> attempo es para ti</h2>
           <p className="text-gray-500 max-w-xl mx-auto">Salud, belleza, educación, servicios y más. Cualquier negocio que trabaja con citas puede estar listo en menos de 5 minutos.</p>
         </m.div>
 
         <m.div variants={fadeUp} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-5 mb-12">
           {clusters.map((cluster) => (
-            <div key={cluster.nombre} className="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-md hover:border-[#6C5CE4]/30 transition-all group">
+            <div key={cluster.nombre} className="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm hover:shadow-md hover:border-[#6C5CE4]/30 transition-[box-shadow,border-color] group">
               <div className="h-1 w-full bg-[#6C5CE4]" />
               <div className="px-6 pt-5 pb-4">
                 <span className="text-5xl font-black text-gray-300 leading-none block mb-1 group-hover:text-[#6C5CE4]/30 transition-colors">
@@ -1160,10 +1161,10 @@ export function CTASection() {
           14 días gratis. Sin tarjeta. Listo en 5 minutos.
         </m.p>
         <m.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="https://app.attempo.cl/registro" className="px-8 py-4 bg-white text-[#6C5CE4] font-bold rounded-xl hover:bg-purple-50 transition-all text-lg shadow-lg hover:-translate-y-0.5">
+          <a href="https://app.attempo.cl/registro" className="px-8 py-4 bg-white text-[#6C5CE4] font-bold rounded-xl hover:bg-purple-50 transition-[background-color,box-shadow,transform] text-lg shadow-lg hover:-translate-y-0.5">
             Probar gratis 14 días
           </a>
-          <a href="/contacto" className="px-8 py-4 bg-white/10 text-white font-semibold rounded-xl hover:bg-white/20 transition-all text-lg border border-white/20">
+          <a href="/contacto" className="px-8 py-4 bg-white/10 text-white font-semibold rounded-xl hover:bg-white/20 transition-[background-color] text-lg border border-white/20">
             Hablar con nosotros
           </a>
         </m.div>
@@ -1202,7 +1203,7 @@ export function SeguridadSection() {
         className="max-w-5xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-12">
-          <span className="text-[#6C5CE4] text-sm font-medium tracking-wider block mb-3">Seguridad y privacidad</span>
+          <span className="text-[#6C5CE4] text-sm font-medium block mb-3">Seguridad y privacidad</span>
           <h2 className="text-3xl font-bold text-gray-900 mb-3">Los datos de tus clientes<br className="hidden sm:block" /> están seguros con nosotros</h2>
           <p className="text-gray-500 max-w-xl mx-auto">Construido desde el primer día con estándares de seguridad para el manejo de datos sensibles de tus clientes.</p>
         </m.div>
@@ -1239,9 +1240,9 @@ export function AttiaSection() {
         <m.div variants={fadeUp} className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <span className="text-[#6C5CE4] text-sm font-medium tracking-wider">Chatbot IA · Activo ahora</span>
+              <span className="text-[#6C5CE4] text-sm font-medium">Chatbot IA · Activo ahora</span>
               <span className="inline-flex items-center gap-1 bg-green-100 text-green-700 text-xs font-bold px-2.5 py-1 rounded-full">
-                <span className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse" />
+                <span className="w-1.5 h-1.5 bg-green-500 rounded-full" />
                 En producción
               </span>
             </div>
@@ -1276,9 +1277,9 @@ export function AttiaSection() {
           </div>
           <div className="bg-white rounded-3xl border border-[#6C5CE4]/10 shadow-xl p-8">
             <div className="flex items-center justify-between mb-6">
-              <p className="text-xs font-semibold text-gray-400 tracking-wider">Attia — conversación real</p>
+              <p className="text-xs font-semibold text-gray-400">Attia — conversación real</p>
               <span className="flex items-center gap-1.5 text-xs text-green-600 font-semibold">
-                <span className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse" /> En línea
+                <span className="w-1.5 h-1.5 bg-green-500 rounded-full" /> En línea
               </span>
             </div>
             <div className="flex flex-col gap-4">
@@ -1342,7 +1343,7 @@ export function ContrasteSection() {
         className="max-w-5xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-12">
-          <span className="inline-block bg-[#6C5CE4]/20 text-[#8B7FF0] text-xs font-bold tracking-widest px-4 py-2 rounded-full mb-6">
+          <span className="inline-block bg-[#6C5CE4]/20 text-[#8B7FF0] text-xs font-bold px-4 py-2 rounded-full mb-6">
             Por qué attempo
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4 leading-tight">
@@ -1358,11 +1359,11 @@ export function ContrasteSection() {
         <m.div variants={fadeUp} className="grid grid-cols-2 gap-3 mb-3">
           <div className="flex items-center gap-2 px-5 py-3 bg-white/5 rounded-2xl border border-white/10">
             <span className="w-6 h-6 bg-red-500/20 rounded-full flex items-center justify-center text-red-400 text-xs font-bold flex-shrink-0">✕</span>
-            <span className="text-white/50 text-sm font-semibold tracking-wider">Sin attempo</span>
+            <span className="text-white/50 text-sm font-semibold">Sin attempo</span>
           </div>
           <div className="flex items-center gap-2 px-5 py-3 bg-[#6C5CE4]/15 rounded-2xl border border-[#6C5CE4]/30">
             <span className="w-6 h-6 bg-[#6C5CE4]/30 rounded-full flex items-center justify-center text-[#8B7FF0] text-xs font-bold flex-shrink-0">✓</span>
-            <span className="text-[#8B7FF0] text-sm font-semibold tracking-wider">Con attempo</span>
+            <span className="text-[#8B7FF0] text-sm font-semibold">Con attempo</span>
           </div>
         </m.div>
 
@@ -1405,7 +1406,7 @@ export function ROISection() {
         className="max-w-4xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-12">
-          <span className="inline-block bg-red-50 text-red-600 text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-5">
+          <span className="inline-block bg-red-50 text-red-600 text-xs font-bold px-4 py-2 rounded-full mb-5">
             Calculadora de inasistencias
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 leading-tight tracking-tight">
@@ -1454,19 +1455,19 @@ export function ROISection() {
             {/* Resultado */}
             <div className="flex flex-col gap-4">
               <div className="bg-red-50 border border-red-100 rounded-2xl p-5">
-                <p className="text-xs font-semibold text-red-500 uppercase tracking-wider mb-1">Dinero que pierdes cada mes</p>
+                <p className="text-xs font-semibold text-red-500 mb-1">Dinero que pierdes cada mes</p>
                 <p className="text-4xl font-bold text-red-600">${perdida.toLocaleString("es-CL")}</p>
                 <p className="text-xs text-red-400 mt-1">{citas} cita{citas !== 1 ? "s" : ""} × ${precio.toLocaleString("es-CL")}</p>
               </div>
 
               <div className="bg-white border border-gray-100 rounded-2xl p-5 flex items-center justify-between">
                 <div>
-                  <p className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1">attempo cuesta</p>
+                  <p className="text-xs font-semibold text-gray-500 mb-1">attempo cuesta</p>
                   <p className="text-2xl font-bold text-gray-800">$24.990<span className="text-sm font-normal text-gray-400">/mes</span></p>
                 </div>
                 <span className="text-3xl">→</span>
                 <div className="text-right">
-                  <p className="text-xs font-semibold text-emerald-600 uppercase tracking-wider mb-1">Recuperas</p>
+                  <p className="text-xs font-semibold text-emerald-600 mb-1">Recuperas</p>
                   <p className={`text-2xl font-bold ${recuperado > 0 ? "text-emerald-600" : "text-gray-400"}`}>
                     ${Math.max(0, recuperado).toLocaleString("es-CL")}
                   </p>
@@ -1521,7 +1522,7 @@ export function OnboardingSection() {
         className="max-w-4xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-14">
-          <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-5">
+          <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold px-4 py-2 rounded-full mb-5">
             Configuración en 5 minutos
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 leading-tight tracking-tight">
@@ -1597,7 +1598,7 @@ export function HomePricingSection() {
         className="max-w-5xl mx-auto"
       >
         <m.div variants={fadeUp} className="text-center mb-14">
-          <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-5">
+          <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold px-4 py-2 rounded-full mb-5">
             Precios
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
@@ -1672,7 +1673,7 @@ export function QuienesSomosSection() {
       >
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <m.div variants={fadeUp}>
-            <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-5">
+            <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold px-4 py-2 rounded-full mb-5">
               Quiénes somos
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-5 leading-tight">

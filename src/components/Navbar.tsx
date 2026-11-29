@@ -104,7 +104,7 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,backdrop-filter,border-color,box-shadow] duration-500 ${
         scrolled
           ? "bg-white/96 backdrop-blur-lg shadow-sm border-b border-gray-100/80"
           : "bg-white/40 backdrop-blur-md border-b border-white/10"
@@ -298,7 +298,7 @@ export default function Navbar() {
                                 <div key={cluster.numero}>
                                   <div className="flex items-baseline gap-2 px-3 mb-1">
                                     <span className="text-base font-black text-gray-200 leading-none">{cluster.numero}</span>
-                                    <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">{cluster.nombre}</span>
+                                    <span className="text-xs font-bold text-gray-500">{cluster.nombre}</span>
                                   </div>
                                   {cluster.items.map((item) => (
                                     <Link
