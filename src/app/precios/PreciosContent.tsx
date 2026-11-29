@@ -385,7 +385,7 @@ export default function PreciosContent() {
       </section>
 
       {/* ── Planes Attia (Solo Chatbot) ─────────────────────────────────────── */}
-      <section className="py-20 px-4 bg-[#f5f3ff] border-t-4 border-[#6C5CE4]/20">
+      <section id="attia" className="py-20 px-4 bg-[#f5f3ff] border-t-4 border-[#6C5CE4]/20">
         <m.div
           className="max-w-5xl mx-auto"
           initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.1 }} variants={stagger}

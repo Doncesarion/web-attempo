@@ -68,7 +68,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <Image src="/logo_attempo.png" alt="Attempo" width={36} height={36} className="rounded-xl" />
+              <Image src="/logo_attempo.png" alt="attempo" width={36} height={36} className="rounded-xl" />
               <span className="font-bold text-xl text-white">attempo</span>
             </Link>
             <p className="text-sm leading-relaxed mb-6 max-w-xs">

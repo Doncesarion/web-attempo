@@ -89,7 +89,7 @@ export default function BlogPage() {
 
                   <div className="flex items-center justify-between pt-4 border-t border-gray-100">
                     <span className="text-xs text-gray-400">{formatFecha(post.fecha)}</span>
-                    <span className="text-sm font-semibold text-[#6C5CE4] flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-200">
+                    <span className="text-sm font-semibold text-[#6C5CE4] flex items-center gap-1 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-200">
                       Leer artículo
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />

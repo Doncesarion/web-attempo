@@ -182,7 +182,7 @@ export function HeroSection() {
                 </div>
                 {/* Day selector */}
                 <div className="px-3 pt-3 pb-2 bg-white border-b border-gray-100 flex-shrink-0">
-                  <p className="text-[8px] text-gray-400 mb-2">Octubre 2026</p>
+                  <p className="text-[8px] text-gray-400 mb-2">{new Date().toLocaleDateString('es-CL', { month: 'long', year: 'numeric' }).replace(/^(.)/, (c) => c.toUpperCase())}</p>
                   <div className="flex gap-1 justify-between">
                     {[
                       { d: "L", n: "28" },
