@@ -93,7 +93,7 @@ export function HeroSection() {
             className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-5"
             style={{ animation: "fade-in-up 0.6s ease both 100ms" }}
           >
-            El ARM que llena tu agenda,{" "}
+            Termina con las inasistencias,{" "}
             <span
               style={{
                 backgroundImage: "linear-gradient(135deg, #6C5CE4 0%, #8B7FF0 45%, #4F46E5 100%)",

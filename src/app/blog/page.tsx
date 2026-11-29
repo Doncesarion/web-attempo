@@ -36,6 +36,8 @@ const categoriaColor: Record<string, string> = {
   Productividad: "bg-blue-50 text-blue-700",
   Gestión: "bg-green-50 text-green-700",
   Tecnología: "bg-purple-50 text-purple-700",
+  Comparativas: "bg-orange-50 text-orange-700",
+  Guías: "bg-teal-50 text-teal-700",
 }
 
 export default function BlogPage() {
@@ -46,7 +48,7 @@ export default function BlogPage() {
       {/* Hero */}
       <section className="py-20 lg:py-28 px-4 bg-gradient-to-b from-[#f5f3ff] to-white">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="text-[#6C5CE4] text-xs font-semibold uppercase tracking-widest mb-4">Blog</p>
+          <p className="text-[#6C5CE4] text-xs font-semibold mb-4">Blog</p>
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 tracking-tight mb-5">
             Recursos para tu práctica
           </h1>

@@ -1628,6 +1628,259 @@ export const posts: Post[] = [
       { tipo: "cta" },
     ],
   },
+  // ── ARTÍCULO NUEVO 1 ────────────────────────────────────────────────────────
+  {
+    slug: "como-reducir-inasistencias-consulta-chile",
+    titulo: "Cómo reducir las inasistencias en tu consulta al 2%: guía práctica",
+    excerpt:
+      "Las inasistencias no son inevitables. Con cobro anticipado y recordatorios automáticos, profesionales chilenos han bajado su tasa al 2%. Aquí está la guía completa.",
+    fecha: "2026-11-20",
+    categoria: "Gestión",
+    tiempoLectura: 7,
+    autor: "Equipo attempo",
+    contenido: [
+      {
+        tipo: "intro",
+        texto:
+          "Una de cada cinco citas se pierde en Chile por inasistencias. Para un profesional con agenda llena, eso son entre $150.000 y $300.000 al mes que simplemente no llegan. Lo peor: en la mayoría de los casos, el cliente ni siquiera avisa.",
+      },
+      { tipo: "h2", texto: "Por qué ocurren las inasistencias" },
+      {
+        tipo: "p",
+        texto:
+          "Las razones son predecibles: el cliente olvidó la cita, surgió algo de último minuto o —la más común— reservó sin compromiso real porque no tuvo que pagar nada al momento de agendar. Este último caso es el más fácil de eliminar.",
+      },
+      { tipo: "h2", texto: "El método que baja la tasa al 2%" },
+      {
+        tipo: "p",
+        texto:
+          "Los profesionales que han conseguido tasas de inasistencia del 2% o menos combinan tres elementos: cobro anticipado obligatorio al reservar, recordatorios automáticos en momentos estratégicos, y un sistema que hace todo esto sin intervención manual.",
+      },
+      { tipo: "h3", texto: "1. Cobro anticipado al reservar" },
+      {
+        tipo: "p",
+        texto:
+          "Cuando el cliente paga al momento de confirmar la cita —ya sea el total o una seña— el nivel de compromiso cambia completamente. No es un turno en una lista: es una cita pagada. Este solo cambio elimina el 80% de las inasistencias según datos de usuarios de attempo.",
+      },
+      { tipo: "h3", texto: "2. Recordatorios en tres momentos clave" },
+      {
+        tipo: "p",
+        texto:
+          "La confirmación inmediata (al reservar), el recordatorio 48 horas antes y el aviso 2 horas antes cubren los tres patrones de olvido más comunes. Con los tres activos, las inasistencias por olvido prácticamente desaparecen.",
+      },
+      { tipo: "h3", texto: "3. Automatización total" },
+      {
+        tipo: "p",
+        texto:
+          "El profesional no puede depender de acordarse de enviar cada recordatorio. El sistema tiene que hacerlo solo, sin excepción, para cada cita. La automatización también elimina el tiempo que se pierde confirmando manualmente por WhatsApp.",
+      },
+      {
+        tipo: "destacado",
+        texto:
+          "Valentina Mora, psicóloga en Santiago, bajó de 5 inasistencias mensuales a 1 después de implementar cobro anticipado con attempo. Recuperó $180.000 al mes.",
+      },
+      { tipo: "h2", texto: "Cómo implementarlo paso a paso" },
+      {
+        tipo: "ul",
+        items: [
+          "Activa el cobro anticipado en tu sistema de agendamiento: elige si cobrar el total o una seña mínima (recomendamos al menos el 30%).",
+          "Configura los tres recordatorios: confirmación inmediata, 48 horas antes y 2 horas antes.",
+          "Comparte tu link de agenda en Instagram, WhatsApp y tu sitio web. Reemplaza las confirmaciones manuales por el sistema.",
+          "Revisa los resultados al mes: compara tu tasa de inasistencias antes y después.",
+        ],
+      },
+      {
+        tipo: "p",
+        texto:
+          "El proceso de configuración en attempo toma menos de 10 minutos. A partir de ahí, el sistema gestiona los cobros y los recordatorios por ti.",
+      },
+      { tipo: "cta" },
+    ],
+  },
+  // ── ARTÍCULO NUEVO 2 ────────────────────────────────────────────────────────
+  {
+    slug: "que-es-un-arm-appointment-relationship-manager",
+    titulo: "¿Qué es un ARM? El sistema que va más allá del CRM para negocios con citas",
+    excerpt:
+      "Un CRM guarda contactos. Una agenda guarda horarios. Un ARM (Appointment Relationship Manager) gestiona la relación completa con el cliente desde que reserva hasta que vuelve.",
+    fecha: "2026-11-18",
+    categoria: "Tecnología",
+    tiempoLectura: 6,
+    autor: "Equipo attempo",
+    contenido: [
+      {
+        tipo: "intro",
+        texto:
+          "El CRM fue diseñado para equipos de ventas. La agenda online fue diseñada para guardar horarios. Pero ninguno de los dos fue diseñado para lo que realmente necesita un profesional con citas: gestionar la relación completa con el cliente antes, durante y después de cada cita.",
+      },
+      { tipo: "h2", texto: "La diferencia entre una agenda, un CRM y un ARM" },
+      {
+        tipo: "p",
+        texto:
+          "Una agenda online permite que los clientes reserven en línea. Es útil, pero pasiva: el cliente agenda, el profesional atiende, y el sistema no hace nada más.",
+      },
+      {
+        tipo: "p",
+        texto:
+          "Un CRM (Customer Relationship Manager) almacena información de contactos y actividades. Fue creado para pipelines de ventas, no para citas recurrentes con cobro al momento de reservar.",
+      },
+      {
+        tipo: "p",
+        texto:
+          "Un ARM (Appointment Relationship Manager) combina lo mejor de ambos y agrega lo que falta: cobra al reservar para eliminar inasistencias, envía recordatorios automáticos, responde preguntas por IA las 24 horas y mantiene el historial completo del cliente.",
+      },
+      {
+        tipo: "destacado",
+        texto:
+          "Un ARM no solo organiza tu agenda: trabaja activamente para que esa agenda esté llena y para que cada cliente que reserva, llegue.",
+      },
+      { tipo: "h2", texto: "Qué hace un ARM que una agenda no hace" },
+      {
+        tipo: "ul",
+        items: [
+          "Cobra al momento de reservar (seña o monto total), eliminando el incentivo a no llegar.",
+          "Envía recordatorios automáticos en momentos estratégicos sin intervención del profesional.",
+          "Responde preguntas frecuentes por IA en WhatsApp, Instagram y Messenger las 24 horas.",
+          "Registra el historial completo de cada cliente: qué servicios tomó, cuándo y cuánto pagó.",
+          "Genera reportes de ingresos, servicios más solicitados y tasa de inasistencias.",
+          "Ofrece horarios alternativos automáticamente cuando una cita es cancelada.",
+        ],
+      },
+      { tipo: "h2", texto: "Para qué tipo de negocio es un ARM" },
+      {
+        tipo: "p",
+        texto:
+          "Cualquier negocio que trabaje con citas se beneficia de un ARM: psicólogos, nutricionistas, barberías, spas, entrenadores personales, dentistas, kinesiólogos, abogados, tutores y más. Si tienes una agenda y quieres que esté llena con personas que realmente lleguen, un ARM es la herramienta correcta.",
+      },
+      { tipo: "h2", texto: "attempo como el primer ARM para Chile" },
+      {
+        tipo: "p",
+        texto:
+          "attempo fue diseñado desde el inicio como un ARM para el mercado chileno. Incluye cobro anticipado con Webpay, Mercado Pago y Klap, recordatorios automáticos por WhatsApp, el chatbot IA Attia para atender en canales digitales las 24 horas, y boletas de honorarios SII integradas. Todo en una sola plataforma, sin comisión por cita.",
+      },
+      { tipo: "cta" },
+    ],
+  },
+  // ── ARTÍCULO NUEVO 3 ────────────────────────────────────────────────────────
+  {
+    slug: "attempo-vs-agendapro-comparativa-2026",
+    titulo: "attempo vs AgendaPro: comparativa para profesionales independientes en Chile 2026",
+    excerpt:
+      "¿Cuál es la diferencia real entre attempo y AgendaPro? Comparamos precios, funciones clave y para qué perfil es mejor cada uno.",
+    fecha: "2026-11-15",
+    categoria: "Comparativas",
+    tiempoLectura: 6,
+    autor: "Equipo attempo",
+    contenido: [
+      {
+        tipo: "intro",
+        texto:
+          "Elegir el sistema de agendamiento correcto no es solo comparar precios. Es entender qué problema resuelve cada herramienta y para qué tipo de negocio fue diseñada. Este análisis compara attempo y AgendaPro desde la perspectiva de un profesional independiente o pequeño centro en Chile.",
+      },
+      { tipo: "h2", texto: "Resumen ejecutivo" },
+      {
+        tipo: "p",
+        texto:
+          "AgendaPro es una solución sólida, orientada principalmente a cadenas, franquicias y negocios con múltiples sedes que necesitan funcionalidades avanzadas de gestión empresarial. attempo está diseñado para profesionales independientes y pequeños centros que quieren eliminar inasistencias, cobrar al reservar de forma obligatoria, automatizar la atención y cobrar al reservar sin pagar comisión por cada transacción.",
+      },
+      { tipo: "h2", texto: "Comparativa de funciones clave" },
+      {
+        tipo: "ul",
+        items: [
+          "Cobro anticipado al reservar: attempo lo incluye de forma nativa en todos los planes. AgendaPro tiene opciones de pago online pero no con el cobro obligatorio como mecanismo central anti-inasistencias.",
+          "Chatbot IA en WhatsApp: attempo incluye Attia en el Plan Business. AgendaPro no incluye chatbot IA nativo en sus planes estándar.",
+          "Boleta de honorarios SII: attempo lo integra directamente con DTE propio. AgendaPro no tiene integración DTE propia.",
+          "Comisión por cita: attempo cobra 0% de comisión. AgendaPro puede cobrar porcentaje sobre pagos procesados según plan.",
+          "Recordatorios automáticos: ambos incluyen recordatorios, aunque attempo los envía exclusivamente por WhatsApp en tres momentos estratégicos.",
+        ],
+      },
+      { tipo: "h2", texto: "Precios (noviembre 2026)" },
+      {
+        tipo: "p",
+        texto:
+          "attempo tiene planes desde $24.990 CLP/mes (Plan Inicio) hasta $119.990 CLP/mes (Plan Business con chatbot IA). AgendaPro parte en un rango de precio similar pero su modelo puede incluir costos adicionales por funciones avanzadas y por volumen.",
+      },
+      {
+        tipo: "destacado",
+        texto:
+          "Para un psicólogo, nutricionista o barbería independiente que quiere eliminar inasistencias con cobro anticipado y sin pagar comisión, attempo es la opción más directa y económica.",
+      },
+      { tipo: "h2", texto: "¿Cuándo elegir AgendaPro?" },
+      {
+        tipo: "p",
+        texto:
+          "AgendaPro tiene sentido cuando el negocio tiene múltiples sedes, muchos profesionales simultáneos, o necesidades de integración empresarial avanzada. Para una cadena de spas o una clínica con 20+ profesionales, AgendaPro puede ofrecer funcionalidades de gestión que attempo aún no tiene en su roadmap inmediato.",
+      },
+      { tipo: "h2", texto: "¿Cuándo elegir attempo?" },
+      {
+        tipo: "p",
+        texto:
+          "attempo es la opción correcta cuando el objetivo principal es eliminar inasistencias, cobrar al reservar de forma obligatoria, automatizar la atención por WhatsApp con IA y emitir boletas SII integradas. Para profesionales independientes y pequeños centros en Chile, attempo resuelve directamente el problema más costoso: el cliente que no llega.",
+      },
+      { tipo: "cta" },
+    ],
+  },
+  // ── ARTÍCULO NUEVO 4 ────────────────────────────────────────────────────────
+  {
+    slug: "cobro-anticipado-citas-como-funciona-chile",
+    titulo: "Cobro anticipado en citas: qué es, cómo funciona y por qué cambia todo",
+    excerpt:
+      "El cobro anticipado al reservar es el cambio más simple y efectivo que puedes hacer en tu consulta. Elimina el 80% de las inasistencias. Así funciona en la práctica.",
+    fecha: "2026-11-10",
+    categoria: "Gestión",
+    tiempoLectura: 5,
+    autor: "Equipo attempo",
+    contenido: [
+      {
+        tipo: "intro",
+        texto:
+          "Durante años, el estándar en Chile fue simple: el cliente reserva, el profesional espera, y si no llega, la hora se pierde. El cobro anticipado cambia esa dinámica por completo: el cliente paga al momento de confirmar la cita, y el incentivo a no llegar desaparece.",
+      },
+      { tipo: "h2", texto: "¿Qué es el cobro anticipado en citas?" },
+      {
+        tipo: "p",
+        texto:
+          "El cobro anticipado es un modelo en el que el cliente paga antes de que se realice la cita, en el momento de hacer la reserva. Puede ser el monto total del servicio o una seña (porcentaje del valor). En ambos casos, el efecto es el mismo: el cliente tiene un compromiso económico real con esa hora.",
+      },
+      { tipo: "h2", texto: "Por qué elimina las inasistencias" },
+      {
+        tipo: "p",
+        texto:
+          "Las inasistencias ocurren mayoritariamente cuando el costo de no llegar es cero. Si el cliente puede reservar sin pagar, puede no llegar sin consecuencias. Con cobro anticipado, existe una pérdida económica concreta en no ir: lo que ya pagó.",
+      },
+      {
+        tipo: "p",
+        texto:
+          "Según datos de usuarios de attempo, el cobro anticipado elimina el 80% de las inasistencias. Esto es consistente con estudios internacionales sobre no-shows en servicios de salud y belleza.",
+      },
+      { tipo: "h2", texto: "¿Seña o monto total? Qué funciona mejor" },
+      {
+        tipo: "ul",
+        items: [
+          "Seña del 30-50%: recomendada para servicios de mayor valor ($50.000+). Reduce la barrera de entrada mientras mantiene el compromiso.",
+          "Pago total al reservar: ideal para servicios de menos de $30.000 o para profesionales con historial alto de inasistencias. Elimina completamente el riesgo.",
+          "Sin cobro anticipado: válido solo si tienes una política de cancelación muy clara y la aplicas con consistencia.",
+        ],
+      },
+      {
+        tipo: "destacado",
+        texto:
+          "Sofía Castillo, esteticista en Providencia, implementó seña obligatoria del 50% con attempo y recuperó $90.000 CLP al mes que antes perdía en horas vacías.",
+      },
+      { tipo: "h2", texto: "Cómo implementarlo sin fricción para el cliente" },
+      {
+        tipo: "p",
+        texto:
+          "La clave está en que el proceso de pago sea parte natural del flujo de reserva, no un paso extra. El cliente entra al link de agenda, elige el horario, ingresa sus datos y paga. Todo en la misma pantalla, en menos de 2 minutos. Con Webpay, Mercado Pago o Klap, el cobro es instantáneo y seguro.",
+      },
+      {
+        tipo: "p",
+        texto:
+          "attempo integra el cobro anticipado directamente en el formulario de reserva. No hay pasos adicionales, no hay que cobrar manualmente, y el dinero llega a tu cuenta sin comisión por cita.",
+      },
+      { tipo: "cta" },
+    ],
+  },
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
