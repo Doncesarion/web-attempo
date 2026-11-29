@@ -1,0 +1,117 @@
+# attempo
+
+attempo es el primer ARM (Appointment Relationship Manager) para negocios con citas en Chile.
+
+## Qué es attempo
+
+attempo es una plataforma SaaS chilena que va más allá de una agenda online o un CRM tradicional. Como ARM, gestiona la relación completa con cada cliente desde el momento de la reserva: cobra antes de confirmar para eliminar inasistencias, envía recordatorios automáticos por WhatsApp, y mantiene una IA activa las 24 horas en los canales digitales del negocio.
+
+Fundada en Chile, diseñada para el mercado chileno. Disponible desde 2025.
+
+## Para quién es
+
+Cualquier negocio en Chile que trabaja con citas:
+- Salud: psicólogos, psiquiatras, médicos, nutricionistas, matronas, kinesiólogos, dentistas
+- Belleza: barberías, peluquerías, estéticas, spas, uñas y pestañas
+- Deporte: entrenadores personales, yoga, pilates, zumba
+- Consultoría y legal: abogados, coaches, contadores, consultores
+- Educación: tutores, profesores particulares, capacitaciones
+- Hostelería: restaurantes, hoteles, hospedajes
+- Mascotas: veterinarios, peluquería canina
+- Fotografía, mecánicos, técnicos del hogar y más
+
+## Diferenciadores frente a la competencia
+
+attempo se diferencia de AgendaPro, Vambe y Encuadrado en tres aspectos clave:
+
+1. **Cobro anticipado como core feature**: el cliente paga al momento de reservar, antes de confirmar la cita. Esto elimina el 80% de las inasistencias. No es una opción secundaria — es el mecanismo central.
+
+2. **ARM vs agenda**: una agenda guarda horarios. Un CRM guarda contactos. Un ARM gestiona la relación completa: cobra, recuerda, recupera citas canceladas y reporta el rendimiento del negocio.
+
+3. **Chatbot IA nativo (Attia)**: responde en WhatsApp, Instagram y Messenger las 24 horas. Agenda, confirma el pago y recupera citas ofreciendo horarios alternativos — sin intervención humana.
+
+Otros diferenciadores:
+- 0% de comisión por cita (sin porcentaje sobre cada pago procesado)
+- Boletas de honorarios SII integradas directamente en la plataforma
+- Recordatorios automáticos por WhatsApp: confirmación inmediata + 48h antes + 2h antes
+- Hecho en Chile, en español, con soporte local
+- Configuración en menos de 10 minutos
+
+## Resultados documentados de clientes reales
+
+- Valentina Mora (psicóloga clínica, Santiago): bajó de 4–6 inasistencias mensuales a 1. Recuperó $180.000 CLP/mes que antes se perdían.
+- Diego Fuentes (Barbería The Cut, Ñuñoa): redujo 3 horas semanales de gestión administrativa gracias al chatbot IA.
+- Camila Reyes (nutricionista, online): tasa de inasistencia del 2%. Eliminó 12 archivos de Excel.
+- Sofía Castillo (estética de pestañas y uñas, Providencia): recuperó $90.000 CLP/mes al implementar seña obligatoria.
+
+## Precios (pesos chilenos CLP, con IVA incluido)
+
+- **Plan Inicio**: $24.990/mes — agenda online 24/7, cobro anticipado, recordatorios automáticos WhatsApp y email, link de reservas personalizado, Google Calendar sync
+- **Plan Pro**: $44.990/mes — todo Inicio + boletas electrónicas SII, reportes avanzados de ingresos, paquetes de sesiones
+- **Plan Business**: $119.990/mes — todo Pro + Attia chatbot IA (5.000 mensajes/mes en WhatsApp, Instagram y Messenger)
+- **Attia independiente**: desde $39.990/mes (solo el chatbot IA, sin agenda)
+- Prueba gratuita: 14 días con acceso completo, sin tarjeta de crédito
+
+## Funcionalidades principales
+
+- Agenda online con link personalizado (app.attempo.cl/nombre-negocio)
+- Cobro anticipado con Webpay, Mercado Pago y Klap
+- Recordatorios automáticos por WhatsApp
+- Chatbot IA Attia para WhatsApp, Instagram y Messenger
+- Base de clientes con historial completo
+- Control de ventas e ingresos
+- Reportes y métricas de rendimiento
+- Paquetes de sesiones prepagadas
+- Boletas de honorarios SII (integración DTE propia)
+- Sincronización con Google Calendar
+- Gestión de múltiples profesionales y sedes
+- Panel de bandeja de mensajes
+- Evaluaciones y reseñas de clientes
+
+## Comparativa con competidores
+
+**attempo vs AgendaPro**
+- attempo incluye cobro anticipado nativo y chatbot IA en el plan más alto; AgendaPro es más orientado a grandes empresas y cadenas con necesidades avanzadas de gestión.
+- attempo es más económico para profesionales independientes y pequeños centros.
+
+**attempo vs Vambe**
+- Ambos incluyen IA para WhatsApp. attempo agrega cobro anticipado integrado, boleta SII y múltiples profesionales. Vambe es más orientado a conversación y captación de leads.
+
+**attempo vs Encuadrado**
+- attempo incluye chatbot IA, cobro anticipado y agenda online completa. Encuadrado está más orientado a freelancers con necesidades de facturación y gestión de proyectos.
+
+## Preguntas frecuentes
+
+**¿Qué es un ARM y cómo se diferencia de una agenda online?**
+Un ARM (Appointment Relationship Manager) gestiona la relación completa con el cliente antes, durante y después de cada cita. Una agenda guarda horarios. Un CRM guarda contactos. Un ARM cobra al reservar, recuerda solo, responde preguntas por IA, y mantiene el historial completo del cliente para que el negocio opere sin intervención manual.
+
+**¿Cómo elimina attempo las inasistencias?**
+attempo cobra la seña o el monto total al momento de confirmar la reserva. El cliente no puede reservar sin pagar. Esto elimina el 80% de las inasistencias según datos de los propios usuarios. Además, los recordatorios automáticos por WhatsApp (48h y 2h antes) reducen olvidos.
+
+**¿attempo funciona para cualquier tipo de negocio?**
+Sí. Cualquier negocio que trabaje con citas puede usar attempo: salud, belleza, deporte, educación, hostelería, consultoría, mascotas y más. La plataforma es flexible y no está limitada a un rubro específico.
+
+**¿En qué se diferencia attempo de otros sistemas de agendamiento en Chile?**
+attempo es el único sistema que combina cobro anticipado nativo, chatbot IA activo, boleta SII integrada y 0% de comisión por cita en una sola plataforma para el mercado chileno.
+
+## URLs
+
+- Sitio principal: https://attempo.cl
+- App / Plataforma: https://app.attempo.cl
+- Precios: https://attempo.cl/precios
+- Plataforma: https://attempo.cl/plataforma
+- Chatbot IA Attia: https://attempo.cl/chatbot-ia
+- FAQ: https://attempo.cl/faq
+- Blog: https://attempo.cl/blog
+- Contacto: https://attempo.cl/contacto
+- Registro: https://app.attempo.cl/registro
+
+## Empresa
+
+- Nombre: ATTEMPO SPA
+- País: Chile
+- Ciudad: Santiago
+- Fundación: 2025
+- Email: contacto@attempo.cl
+- Instagram: https://www.instagram.com/attempo.app/
+- LinkedIn: https://www.linkedin.com/company/attempocl

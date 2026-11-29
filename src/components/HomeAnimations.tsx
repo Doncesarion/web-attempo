@@ -85,7 +85,7 @@ export function HeroSection() {
         <div className="text-center lg:text-left order-1 lg:order-1">
           <div style={{ animation: "fade-in-up 0.6s ease both 0ms" }}>
             <span className="inline-flex items-center gap-2 bg-[#6C5CE4]/10 text-[#6C5CE4] px-4 py-1.5 rounded-full text-sm font-medium mb-5">
-              Cobra antes — IA 24/7 — sin comisión
+              El primer ARM para negocios con citas en Chile
             </span>
           </div>
 
@@ -93,7 +93,7 @@ export function HeroSection() {
             className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-5"
             style={{ animation: "fade-in-up 0.6s ease both 100ms" }}
           >
-            Llena tu agenda,{" "}
+            El ARM que llena tu agenda,{" "}
             <span
               style={{
                 backgroundImage: "linear-gradient(135deg, #6C5CE4 0%, #8B7FF0 45%, #4F46E5 100%)",
@@ -110,7 +110,7 @@ export function HeroSection() {
             className="text-lg sm:text-xl text-gray-600 mb-6 max-w-lg mx-auto lg:mx-0 leading-relaxed"
             style={{ animation: "fade-in-up 0.6s ease both 200ms" }}
           >
-            El sistema que llena tu agenda, cobra la seña al reservar y atiende en WhatsApp las 24 horas — sin que tú hagas nada. Para restaurantes, barberías, psicólogos, spas y cualquier negocio con citas en Chile.
+            attempo es el primer Appointment Relationship Manager para Chile: cobra al reservar, elimina las inasistencias y atiende en WhatsApp las 24 horas — sin que tú hagas nada. Para psicólogos, barberías, spas, restaurantes y cualquier negocio con citas.
           </p>
 
           {/* Rubros pill row */}
@@ -146,16 +146,16 @@ export function HeroSection() {
             className="text-sm text-gray-400 mt-2 text-center lg:text-left"
             style={{ animation: "fade-in-up 0.6s ease both 400ms" }}
           >
-            14 días gratis · desde $24.990/mes · sin tarjeta
+            14 días gratis — desde $24.990/mes — sin tarjeta de crédito
           </p>
 
           <div
             className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 justify-center lg:justify-start text-sm text-gray-500"
             style={{ animation: "fade-in-up 0.6s ease both 400ms" }}
           >
-            <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-green-500 flex-shrink-0" /> Listo en 5 minutos</span>
+            <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-green-500 flex-shrink-0" /> Sin inasistencias no pagas</span>
             <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-green-500 flex-shrink-0" /> Soporte en español</span>
-            <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-green-500 flex-shrink-0" /> Cobro online incluido</span>
+            <span className="flex items-center gap-1.5"><Check className="w-4 h-4 text-green-500 flex-shrink-0" /> 0% de comisión por cita</span>
           </div>
         </div>
 
@@ -567,10 +567,10 @@ export function FeaturesSection() {
         <m.div variants={fadeUp} className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-16 pb-8 border-b border-gray-100">
           <div>
             <span className="text-[#6C5CE4] text-sm font-medium">Funcionalidades</span>
-            <h2 className="text-4xl font-bold text-gray-900 mt-2">Todo lo que necesitas<br className="hidden sm:block" /> en un solo lugar</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mt-2">Todo lo que un ARM<br className="hidden sm:block" /> hace por tu negocio</h2>
           </div>
           <p className="text-gray-500 text-sm leading-relaxed max-w-xs lg:text-right">
-            Sin apps extra, sin integraciones complicadas. attempo centraliza todo tu flujo de trabajo.
+            Una sola plataforma que agenda, cobra, recuerda, responde y reporta. Sin apps extra ni integraciones complicadas.
           </p>
         </m.div>
 
@@ -596,7 +596,7 @@ export function FeaturesSection() {
         </div>
         <m.div variants={fadeUp} className="mt-10 text-center">
           <Link href="/plataforma" className="inline-flex items-center gap-2 text-[#6C5CE4] font-medium hover:underline text-sm">
-            Ver la plataforma completa →
+            Ver todo lo que incluye el ARM →
           </Link>
         </m.div>
       </m.div>
@@ -622,13 +622,13 @@ export function ScreenshotsSection() {
       >
         <m.div variants={fadeUp} className="text-center mb-16">
           <span className="inline-block bg-[#6C5CE4]/20 text-[#8B7FF0] text-xs font-bold px-4 py-2 rounded-full mb-6">
-            La plataforma
+            El ARM por dentro
           </span>
           <h2 className="text-5xl sm:text-6xl font-bold text-white mb-4 leading-tight">
-            Diseñada para que<br />
-            <span className="text-[#8B7FF0]">trabajes menos</span>
+            Así se ve attempo<br />
+            <span className="text-[#8B7FF0]">por dentro</span>
           </h2>
-          <p className="text-gray-400 max-w-xl mx-auto text-lg">Interfaz limpia, rápida y en español. Disponible en computador y celular.</p>
+          <p className="text-gray-400 max-w-xl mx-auto text-lg">Interfaz limpia, rápida y en español. Todo lo que tu negocio necesita, sin curva de aprendizaje.</p>
         </m.div>
 
         <div className="grid lg:grid-cols-5 gap-8 items-center">
@@ -961,8 +961,8 @@ export function TestimonialsSection() {
         className="max-w-7xl mx-auto"
       >
         <m.div variants={fadeUp} className="mb-16">
-          <span className="text-[#8B7FF0] text-sm font-medium">Testimonios</span>
-          <h2 className="text-4xl font-bold text-white mt-2">Lo que dicen quienes ya usan attempo</h2>
+          <span className="text-[#8B7FF0] text-sm font-medium">Resultados reales</span>
+          <h2 className="text-4xl font-bold text-white mt-2">Quienes usan attempo recuperan entre $90.000 y $180.000 al mes</h2>
         </m.div>
 
         <div className="grid lg:grid-cols-3 gap-6">
@@ -1155,14 +1155,14 @@ export function CTASection() {
         className="max-w-3xl mx-auto text-center relative"
       >
         <m.h2 variants={fadeUp} className="text-4xl sm:text-5xl font-bold text-white mb-4">
-          Es hora de estar a tiempo
+          Activa tu ARM gratis hoy
         </m.h2>
         <m.p variants={fadeUp} className="text-purple-200 mb-10 text-xl">
-          14 días gratis. Sin tarjeta. Listo en 5 minutos.
+          14 días gratis — sin tarjeta — listo en 10 minutos.
         </m.p>
         <m.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="https://app.attempo.cl/registro" className="px-8 py-4 bg-white text-[#6C5CE4] font-bold rounded-xl hover:bg-purple-50 transition-[background-color,box-shadow,transform] text-lg shadow-lg hover:-translate-y-0.5">
-            Probar gratis 14 días
+            Empezar gratis — 14 días
           </a>
           <a href="/contacto" className="px-8 py-4 bg-white/10 text-white font-semibold rounded-xl hover:bg-white/20 transition-[background-color] text-lg border border-white/20">
             Hablar con nosotros
@@ -1240,17 +1240,17 @@ export function AttiaSection() {
         <m.div variants={fadeUp} className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <span className="text-[#6C5CE4] text-sm font-medium">Chatbot IA · Activo ahora</span>
+              <span className="text-[#6C5CE4] text-sm font-medium">Attia — el ARM de tus canales digitales</span>
               <span className="inline-flex items-center gap-1 bg-green-100 text-green-700 text-xs font-bold px-2.5 py-1 rounded-full">
                 <span className="w-1.5 h-1.5 bg-green-500 rounded-full" />
                 En producción
               </span>
             </div>
             <h2 className="text-4xl font-bold text-gray-900 mb-5 leading-tight">
-              La IA que agenda,<br className="hidden sm:block" /> cobra y recupera citas<br className="hidden sm:block" /> por ti.
+              La IA que agenda,<br className="hidden sm:block" /> cobra y recupera citas<br className="hidden sm:block" /> en tus canales.
             </h2>
             <p className="text-gray-500 text-lg mb-6 leading-relaxed">
-              attia responde en WhatsApp, Instagram y Messenger las 24 horas. Agenda, confirma el pago y recupera citas canceladas — sin que tú hagas nada. No es "próximamente": ya está activo.
+              Attia es el asistente IA de attempo: responde en WhatsApp, Instagram y Messenger las 24 horas. Agenda, cobra la seña y recupera citas canceladas ofreciendo horarios alternativos — sin que tú intervengas. Ya está activo.
             </p>
             <ul className="flex flex-col gap-3 mb-8">
               {[
@@ -1277,7 +1277,7 @@ export function AttiaSection() {
           </div>
           <div className="bg-white rounded-3xl border border-[#6C5CE4]/10 shadow-xl p-8">
             <div className="flex items-center justify-between mb-6">
-              <p className="text-xs font-semibold text-gray-400">Attia — conversación real</p>
+              <p className="text-xs font-semibold text-gray-400">Attia en acción — conversación real</p>
               <span className="flex items-center gap-1.5 text-xs text-green-600 font-semibold">
                 <span className="w-1.5 h-1.5 bg-green-500 rounded-full" /> En línea
               </span>
@@ -1344,14 +1344,14 @@ export function ContrasteSection() {
       >
         <m.div variants={fadeUp} className="text-center mb-12">
           <span className="inline-block bg-[#6C5CE4]/20 text-[#8B7FF0] text-xs font-bold px-4 py-2 rounded-full mb-6">
-            Por qué attempo
+            ARM vs agenda tradicional
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4 leading-tight">
-            Nacimos para que te{" "}
-            <span className="text-[#8B7FF0]">enfoques en lo tuyo</span>
+            Un ARM va más allá de{" "}
+            <span className="text-[#8B7FF0]">una agenda o un CRM</span>
           </h2>
           <p className="text-gray-400 max-w-xl mx-auto text-lg">
-            Sin WhatsApp sin responder. Sin planillas de Excel. Sin cobros pendientes.
+            Una agenda guarda horarios. Un CRM guarda contactos. Un ARM gestiona la relación completa desde que el cliente reserva hasta que vuelve — cobrando, recordando y recuperando citas por ti.
           </p>
         </m.div>
 
@@ -1359,11 +1359,11 @@ export function ContrasteSection() {
         <m.div variants={fadeUp} className="grid grid-cols-2 gap-3 mb-3">
           <div className="flex items-center gap-2 px-5 py-3 bg-white/5 rounded-2xl border border-white/10">
             <span className="w-6 h-6 bg-red-500/20 rounded-full flex items-center justify-center text-red-400 text-xs font-bold flex-shrink-0">✕</span>
-            <span className="text-white/50 text-sm font-semibold">Sin attempo</span>
+            <span className="text-white/50 text-sm font-semibold">Con agenda tradicional</span>
           </div>
           <div className="flex items-center gap-2 px-5 py-3 bg-[#6C5CE4]/15 rounded-2xl border border-[#6C5CE4]/30">
             <span className="w-6 h-6 bg-[#6C5CE4]/30 rounded-full flex items-center justify-center text-[#8B7FF0] text-xs font-bold flex-shrink-0">✓</span>
-            <span className="text-[#8B7FF0] text-sm font-semibold">Con attempo</span>
+            <span className="text-[#8B7FF0] text-sm font-semibold">Con el ARM de attempo</span>
           </div>
         </m.div>
 
@@ -1407,7 +1407,7 @@ export function ROISection() {
       >
         <m.div variants={fadeUp} className="text-center mb-12">
           <span className="inline-block bg-red-50 text-red-600 text-xs font-bold px-4 py-2 rounded-full mb-5">
-            Calculadora de inasistencias
+            Calculadora de pérdidas
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 leading-tight tracking-tight">
             ¿Cuánto dinero pierdes<br className="hidden sm:block" /> cada mes por inasistencias?
@@ -1478,7 +1478,7 @@ export function ROISection() {
                 href="https://app.attempo.cl/registro"
                 className="flex items-center justify-center gap-2 w-full py-4 bg-[#6C5CE4] hover:bg-[#5A4BD1] text-white font-bold rounded-2xl transition-colors text-sm shadow-lg shadow-[#6C5CE4]/20"
               >
-                Empieza gratis y deja de perder ese dinero →
+                Activa tu ARM gratis — deja de perder ese dinero →
               </a>
               <p className="text-center text-xs text-gray-400">14 días gratis · Sin tarjeta · Listo en 5 minutos</p>
             </div>
@@ -1523,13 +1523,13 @@ export function OnboardingSection() {
       >
         <m.div variants={fadeUp} className="text-center mb-14">
           <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold px-4 py-2 rounded-full mb-5">
-            Configuración en 5 minutos
+            Activación en 10 minutos
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3 leading-tight tracking-tight">
-            ¿Qué pasa después de registrarte?
+            De cero a tu primer ARM en menos de 10 minutos
           </h2>
           <p className="text-gray-500 max-w-lg mx-auto">
-            Sin onboarding eterno. Sin asistente que te explique todo. Solo tres pasos y ya estás recibiendo citas.
+            Sin onboarding eterno. Solo tres pasos y tu ARM ya está trabajando por ti.
           </p>
         </m.div>
 
@@ -1555,7 +1555,7 @@ export function OnboardingSection() {
             href="https://app.attempo.cl/registro"
             className="inline-flex items-center gap-2 px-8 py-4 bg-[#6C5CE4] hover:bg-[#5A4BD1] text-white font-bold rounded-xl transition-colors shadow-lg shadow-[#6C5CE4]/20"
           >
-            Empieza gratis ahora →
+            Activa tu ARM gratis →
           </a>
           <p className="text-xs text-gray-400 mt-3">Sin tarjeta · 14 días de prueba · Cancela cuando quieras</p>
         </m.div>
@@ -1599,10 +1599,10 @@ export function HomePricingSection() {
       >
         <m.div variants={fadeUp} className="text-center mb-14">
           <span className="inline-block bg-[#6C5CE4]/10 text-[#6C5CE4] text-xs font-bold px-4 py-2 rounded-full mb-5">
-            Precios
+            Elige tu ARM
           </span>
           <h2 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-            Simple y transparente
+            Un ARM para cada tamaño de negocio
           </h2>
           <p className="text-gray-500 text-lg max-w-xl mx-auto">Sin letra chica. Cambia o cancela cuando quieras.</p>
         </m.div>
