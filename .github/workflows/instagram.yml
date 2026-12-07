@@ -1,0 +1,54 @@
+name: Instagram (@attempo.app)
+
+# Se corre a mano desde GitHub: Actions → «Instagram (@attempo.app)» → Run workflow.
+# «probar» no publica nada. «publicar» exige escribir el nombre de la pieza en «confirmar».
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "probar (no publica) o publicar"
+        type: choice
+        options: [probar, publicar]
+        default: probar
+      pieza:
+        description: "Carpeta de la pieza en instagram/piezas (vacío = solo probar la conexión)"
+        type: string
+        default: ""
+      confirmar:
+        description: "Para publicar, repite aquí el nombre de la pieza"
+        type: string
+        default: ""
+      rama:
+        description: "Rama donde está la pieza"
+        type: string
+        default: main
+
+concurrency:
+  group: instagram-publicar
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.rama }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Ejecutar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841425045716628"
+          ACCION: ${{ inputs.accion }}
+          PIEZA: ${{ inputs.pieza }}
+          CONFIRMAR: ${{ inputs.confirmar }}
+          REPO: ${{ github.repository }}
+        run: |
+          export RAW_BASE="https://raw.githubusercontent.com/${REPO}/$(git rev-parse HEAD)"
+          node scripts/instagram/ig.mjs
