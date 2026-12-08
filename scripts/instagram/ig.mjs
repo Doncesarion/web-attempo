@@ -139,6 +139,8 @@ async function publicar(p) {
     const extra = { media_type: "REELS", caption: p.caption, share_to_feed: String(p.compartir_en_feed !== false) };
     if (p.portada) extra.cover_url = urlPublica(p, p.portada);
     if (p.thumb_offset_ms) extra.thumb_offset = String(p.thumb_offset_ms);
+    if (p.nombre_audio) extra.audio_name = p.nombre_audio;
+    if (p.ubicacion_id) extra.location_id = String(p.ubicacion_id);
     if (p.colaboradores?.length) extra.collaborators = JSON.stringify(p.colaboradores);
     contenedor = await crearContenedor(p, p.archivos[0], extra);
   } else if (p.tipo === "imagen") {
