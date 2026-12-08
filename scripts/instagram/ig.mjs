@@ -125,9 +125,15 @@ async function esperarListo(id) {
 async function crearContenedor(p, archivo, extra) {
   const ext = extname(archivo).toLowerCase();
   if (VIDEO.has(ext)) {
-    const { id } = await graph(`/${IG_USER_ID}/media`, { method: "POST", params: { ...extra, upload_type: "resumable" } });
-    await subirVideo(id, join(p.dir, archivo));
-    return id;
+    try {
+      const { id } = await graph(`/${IG_USER_ID}/media`, { method: "POST", params: { ...extra, upload_type: "resumable" } });
+      await subirVideo(id, join(p.dir, archivo));
+      return id;
+    } catch (e) {
+      resumen(`- Subida directa falló (${e.message}); reintento con la URL pública del video`);
+      const { id } = await graph(`/${IG_USER_ID}/media`, { method: "POST", params: { ...extra, video_url: urlPublica(p, archivo) } });
+      return id;
+    }
   }
   const { id } = await graph(`/${IG_USER_ID}/media`, { method: "POST", params: { ...extra, image_url: urlPublica(p, archivo) } });
   return id;
