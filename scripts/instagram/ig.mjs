@@ -184,6 +184,35 @@ async function publicar(p) {
   resumen(`- ${permalink || `id ${id}`}`);
 }
 
+
+// Solo lectura: métricas de las últimas publicaciones y de la cuenta.
+async function metricas() {
+  const { data = [] } = await graph(`/${IG_USER_ID}/media`, {
+    params: { fields: "id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count", limit: "10" },
+  });
+  resumen(`\n## Métricas por publicación`);
+  const nombres = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time", "ig_reels_video_view_total_time", "profile_visits", "follows"];
+  for (const m of data) {
+    resumen(`\n### ${m.timestamp} · ${m.media_product_type}/${m.media_type} · ${m.permalink}`);
+    resumen(`- like_count ${m.like_count} · comments_count ${m.comments_count}`);
+    for (const n of nombres) {
+      try {
+        const r = await graph(`/${m.id}/insights`, { params: { metric: n } });
+        const v = r.data?.[0]?.values?.[0]?.value ?? r.data?.[0]?.total_value?.value;
+        resumen(`- ${n}: ${JSON.stringify(v)}`);
+      } catch (e) { resumen(`- ${n}: (no disponible: ${e.message.slice(0, 120)})`); }
+    }
+  }
+  resumen(`\n## Cuenta (últimos 3 días)`);
+  const since = Math.floor(Date.now() / 1000) - 3 * 86400;
+  for (const n of ["reach", "views", "profile_views", "accounts_engaged", "total_interactions", "follows_and_unfollows", "website_clicks"]) {
+    try {
+      const r = await graph(`/${IG_USER_ID}/insights`, { params: { metric: n, period: "day", metric_type: "total_value", since: String(since), until: String(Math.floor(Date.now() / 1000)) } });
+      resumen(`- ${n}: ${JSON.stringify(r.data?.[0]?.total_value ?? r.data?.[0]?.values)}`);
+    } catch (e) { resumen(`- ${n}: (no disponible: ${e.message.slice(0, 120)})`); }
+  }
+}
+
 if (!IG_TOKEN) fallar("Falta el secreto IG_TOKEN en el repositorio (Settings → Secrets and variables → Actions)");
 try {
   await probarCuenta();
@@ -193,6 +222,7 @@ try {
     if (CONFIRMAR.trim() !== PIEZA.trim()) fallar("Para publicar, escribe en «confirmar» el mismo nombre de la pieza");
     await publicar(pieza);
   } else {
+    if (process.env.METRICAS !== "no") await metricas();
     resumen(`\nModo prueba: no se publicó nada.`);
   }
 } catch (e) {
