@@ -56,10 +56,10 @@ async function probarCuenta() {
   resumen(`- Publicaciones: ${cuenta.media_count} · Seguidores: ${cuenta.followers_count ?? "?"}`);
   resumen(`- Publicaciones por API en las últimas 24 h: ${cfg.quota_usage ?? "?"} de ${cfg.config?.quota_total ?? "?"}`);
   try {
-    const dbg = await graph(`/debug_token`, { params: { input_token: IG_TOKEN } });
-    const d = dbg.data || {};
-    resumen(`- Token: app ${d.app_id} · tipo ${d.type} · vence ${d.expires_at ? new Date(d.expires_at * 1000).toISOString() : "nunca"} · creado ${d.issued_at ? new Date(d.issued_at * 1000).toISOString() : "?"}`);
-    resumen(`- Permisos del token: ${(d.scopes || []).join(", ")}`);
+    const yo = await graph(`/me`, { params: { fields: "id,name" } });
+    const perms = await graph(`/me/permissions`);
+    resumen(`- Token de: ${yo.name} (${yo.id})`);
+    resumen(`- Permisos del token: ${(perms.data || []).map((x) => `${x.permission}=${x.status}`).join(", ")}`);
   } catch (e) {
     resumen(`- No pude leer los permisos del token: ${e.message}`);
   }
