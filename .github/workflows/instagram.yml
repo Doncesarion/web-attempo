@@ -43,7 +43,7 @@ jobs:
           node-version: 22
       - name: Ejecutar
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN_ATTEMPO || secrets.IG_TOKEN }}
           IG_USER_ID: "17841425045716628"
           ACCION: ${{ inputs.accion }}
           PIEZA: ${{ inputs.pieza }}
